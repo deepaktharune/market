@@ -23,6 +23,7 @@ public class MarketSer {
 	
 public Apple createapple(Apple apple) {
 	repo.save(apple);
+	log.info("sample log to test");
 	return apple;
 }
 public Apple getapplebyid(Integer id) {
